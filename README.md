@@ -24,4 +24,10 @@ If you would like to run the project locally to contribute, please refer to the 
 
 :sparkles: An immeasurable thank you also to the users who contributed to Awesome Gamified! You can check them out [here](https://github.com/carolinaknoll/awesome-gamified/graphs/contributors). Our contributors rock! :eyeglasses:
 
+
+### :video_game: Gamified Resource Suggestion
+
+- [Interview Warmup](https://grow.google/certificates/interview-warmup/) - Practice job interviews in a gamified learning experience.
+
+
 And finally, thanks to everyone who contributed externally with comments and insights about how to improve the project.
